@@ -1,0 +1,1 @@
+ako se ovo vidi valjd je dobro
